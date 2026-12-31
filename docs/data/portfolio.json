@@ -1,0 +1,146 @@
+{
+  "profile": {
+    "id": 1,
+    "fullName": "Nisha Lohbande",
+    "headline": "Java Full Stack Developer",
+    "location": "Pune, India",
+    "email": "nishalohbande@gmail.com",
+    "phone": "",
+    "linkedinUrl": "https://linkedin.com",
+    "githubUrl": "https://github.com/nishalohbande-sys",
+    "websiteUrl": "",
+    "profileImage": "",
+    "availability": "Available for opportunities",
+    "template": "midnight-purple",
+    "ctaText": "See Portfolio",
+    "ctaUrl": "#projects",
+    "published": true,
+    "summary": "Building intelligent digital products, sleek dark-mode interfaces, and full-stack web applications powered by <b>Java 21</b>, <b>Spring Boot</b>, <b>JSP</b>, and <b>MySQL</b>.",
+    "about": "I bridge clean UI design and full-stack Java engineering to ship responsive, reliable web applications. Passionate about Spring Boot APIs, database modeling, and crafting smooth user experiences."
+  },
+  "experience": [
+    {
+      "id": 1,
+      "title": "Java Full Stack Developer",
+      "subtitle": "AIFolio Studio · Pune",
+      "startDate": "Aug 2024",
+      "endDate": "Present",
+      "description": "Designed and built dynamic portfolio CMS platforms with Spring Boot 3.4, JSP/JSTL, Spring Security, MySQL, and interactive live-preview editors.",
+      "tags": "Java 21,Spring Boot,MySQL,JSP",
+      "badgeColor": "#a855f7",
+      "featured": true
+    },
+    {
+      "id": 2,
+      "title": "Backend & Web Developer",
+      "subtitle": "CloudCraft Projects · Remote",
+      "startDate": "Jun 2023",
+      "endDate": "Jul 2024",
+      "description": "Developed REST APIs, role-based dashboards, and database-driven management modules with Hibernate JPA and responsive frontends.",
+      "tags": "Spring MVC,Hibernate,REST API,CSS3",
+      "badgeColor": "#8b5cf6",
+      "featured": false
+    },
+    {
+      "id": 3,
+      "title": "Software Engineering Trainee",
+      "subtitle": "Nova Tech Labs · Pune",
+      "startDate": "Jan 2022",
+      "endDate": "May 2023",
+      "description": "Built CRUD web applications, practiced OOP design patterns, and collaborated on Git-based Maven workflows.",
+      "tags": "Core Java,JavaScript,Git,SQL",
+      "badgeColor": "#c084fc",
+      "featured": false
+    }
+  ],
+  "projects": [
+    {
+      "id": 1,
+      "title": "AIFolio Portfolio Builder",
+      "subtitle": "Full Stack CMS",
+      "startDate": "2025",
+      "endDate": "2026",
+      "description": "Dark-purple split-screen portfolio builder with live draft preview, drag-and-drop skill tags, multi-theme switcher, and secure admin login.",
+      "tags": "Spring Boot,JSP,MySQL",
+      "linkUrl": "https://github.com/nishalohbande-sys",
+      "imageUrl": "",
+      "badgeColor": "#a855f7",
+      "featured": true
+    },
+    {
+      "id": 2,
+      "title": "School Management System",
+      "subtitle": "Enterprise Web App",
+      "startDate": "2024",
+      "endDate": "2025",
+      "description": "Role-based academic portal for managing students, teachers, classes, attendance, and reports using Java Spring Boot and MySQL.",
+      "tags": "Java,Hibernate,MySQL",
+      "linkUrl": "https://github.com/nishalohbande-sys",
+      "imageUrl": "",
+      "badgeColor": "#38bdf8",
+      "featured": true
+    },
+    {
+      "id": 3,
+      "title": "Design System UI Kit",
+      "subtitle": "Frontend Architecture",
+      "startDate": "2024",
+      "endDate": "2024",
+      "description": "Responsive dark-mode UI kit with theme tokens, glass cards, modals, timelines, and accessible form controls.",
+      "tags": "CSS3,UI/UX,JavaScript",
+      "linkUrl": "https://github.com/nishalohbande-sys",
+      "imageUrl": "",
+      "badgeColor": "#f43f5e",
+      "featured": false
+    },
+    {
+      "id": 4,
+      "title": "REST Inventory API",
+      "subtitle": "Backend Service",
+      "startDate": "2023",
+      "endDate": "2024",
+      "description": "Clean Spring Boot REST API with validation, JPA pagination, exception handling, and MySQL persistence.",
+      "tags": "REST API,Spring Boot,Maven",
+      "linkUrl": "https://github.com/nishalohbande-sys",
+      "imageUrl": "",
+      "badgeColor": "#22c55e",
+      "featured": false
+    }
+  ],
+  "skills": [
+    { "id": 1, "title": "Java 21" },
+    { "id": 2, "title": "Spring Boot" },
+    { "id": 3, "title": "JSP & JSTL" },
+    { "id": 4, "title": "Hibernate JPA" },
+    { "id": 5, "title": "MySQL" },
+    { "id": 6, "title": "REST APIs" },
+    { "id": 7, "title": "Spring Security" },
+    { "id": 8, "title": "JavaScript" },
+    { "id": 9, "title": "HTML5 & CSS3" },
+    { "id": 10, "title": "UI/UX Design" },
+    { "id": 11, "title": "Git & GitHub" },
+    { "id": 12, "title": "Maven" }
+  ],
+  "education": [
+    {
+      "id": 1,
+      "title": "Bachelor of Technology / Computer Science",
+      "subtitle": "Pune, India",
+      "startDate": "2020",
+      "endDate": "2024",
+      "description": "Focused on Core Java, Data Structures, Database Management Systems, and Full Stack Web Development.",
+      "linkUrl": ""
+    }
+  ],
+  "certificates": [
+    {
+      "id": 1,
+      "title": "Java Full Stack Development",
+      "subtitle": "Certification",
+      "startDate": "2024",
+      "endDate": "",
+      "description": "Hands-on training covering Java, Spring Boot, JPA, MySQL, REST APIs, and modern frontend development.",
+      "linkUrl": ""
+    }
+  ]
+}
